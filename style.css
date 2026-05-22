@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#e0d5e8;
+}
+
+/* Center Card */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Profile Card */
+.card{
+    background:white;
+    padding:30px;
+    width:370px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Circular Image */
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+    border: 3px solid #796a89;
+    padding: 3px;
+}
+
+/* Text */
+h1{
+    font-size:22px;
+    color:#5a456b;
+}
+
+.role{
+    color:#7A8799;
+    margin-bottom:10px;
+}
+
+.desc{
+    font-size:14px;
+    color:#4A5568;
+    margin-bottom:15px;
+    line-height:1.5;
+}
+
+.helper-text{
+    font-size:13px;
+    margin-bottom:20px;
+    color:#6B7280;
+}
+
+.helper-text a{
+    color:#857ea3;
+    text-decoration:none;
+    font-weight:500;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+/* Button */
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:12px;
+    background:#E7DDFB;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:#D6C4F5;
+}
